@@ -15,7 +15,6 @@ The Hospital Management System is a console-based Java application developed usi
 ## Technologies Used
 - Java
 - Object-Oriented Programming (OOP)
-- ArrayList
 - VS Code
 
 ## OOP Concepts Implemented
